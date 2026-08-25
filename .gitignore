@@ -13,6 +13,7 @@ subset-files
 .ninja_log
 build.ninja
 
+
 # OS generated files #
 ######################
 .DS_Store
@@ -39,3 +40,7 @@ Thumbs.db
 *(Otomatik Kaydedildi).*
 *（自动存储）.*
 *（已自動儲存）.*
+
+# Fontlab specific
+###################
+*.backup
